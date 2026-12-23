@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Scientific Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <div class="calculator-body">
+            <!-- Calculator Header -->
+            <div class="calc-header">
+                <span class="brand-text">SCIENTIFIC CALCULATOR</span>
+            </div>
+            
+            <!-- LCD Display -->
+            <div class="lcd-display">
+                <div class="lcd-indicators">
+                    <span id="shiftIndicator" class="lcd-indicator">SHIFT</span>
+                    <span id="alphaIndicator" class="lcd-indicator">ALPHA</span>
+                    <span id="memoryIndicator" class="lcd-indicator">M</span>
+                    <span id="angleIndicator" class="lcd-indicator">DEG</span>
+                </div>
+                <div class="lcd-expression" id="expressionDisplay">0</div>
+                <div class="lcd-result" id="resultDisplay"></div>
+            </div>
+            
+            <!-- Mode Buttons Row -->
+            <div class="mode-row">
+                <button class="btn-mode" id="shiftBtn" onclick="calc.toggleShift()">
+                    <span class="btn-secondary">SETUP</span>
+                    <span class="btn-primary">SHIFT</span>
+                </button>
+                <button class="btn-mode" id="alphaBtn" onclick="calc.toggleAlpha()">
+                    <span class="btn-secondary">MODE</span>
+                    <span class="btn-primary">ALPHA</span>
+                </button>
+                <button class="btn-mode" onclick="calc.openSettings()">
+                    <span class="btn-secondary">SETUP</span>
+                    <span class="btn-primary">MODE</span>
+                </button>
+                <button class="btn-mode" onclick="calc.toggleHistory()">
+                    <span class="btn-secondary">HIST</span>
+                    <span class="btn-primary">REPLAY</span>
+                </button>
+            </div>
+            
+            <!-- Scientific Functions Grid -->
+            <div class="keypad">
+                <!-- Row 1: Trigonometric Functions -->
+                <button class="btn btn-sci" onclick="calc.inputFunction('sin')">
+                    <span class="btn-secondary">sin⁻¹</span>
+                    <span class="btn-primary">sin</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('cos')">
+                    <span class="btn-secondary">cos⁻¹</span>
+                    <span class="btn-primary">cos</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('tan')">
+                    <span class="btn-secondary">tan⁻¹</span>
+                    <span class="btn-primary">tan</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('sinh')">
+                    <span class="btn-secondary">sinh⁻¹</span>
+                    <span class="btn-primary">sinh</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('cosh')">
+                    <span class="btn-secondary">cosh⁻¹</span>
+                    <span class="btn-primary">cosh</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('tanh')">
+                    <span class="btn-secondary">tanh⁻¹</span>
+                    <span class="btn-primary">tanh</span>
+                </button>
+                
+                <!-- Row 2: More Scientific Functions -->
+                <button class="btn btn-sci" onclick="calc.inputFunction('log')">
+                    <span class="btn-secondary">10ˣ</span>
+                    <span class="btn-primary">log</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('ln')">
+                    <span class="btn-secondary">eˣ</span>
+                    <span class="btn-primary">ln</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFunction('sqrt')">
+                    <span class="btn-secondary">∛</span>
+                    <span class="btn-primary">√</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputPower(2)">
+                    <span class="btn-secondary">x³</span>
+                    <span class="btn-primary">x²</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputOperator('^')">
+                    <span class="btn-secondary">xʸ</span>
+                    <span class="btn-primary">^</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputFactorial()">
+                    <span class="btn-secondary">x!</span>
+                    <span class="btn-primary">!</span>
+                </button>
+                
+                <!-- Row 3: Constants and Functions -->
+                <button class="btn btn-sci" onclick="calc.inputFunction('abs')">
+                    <span class="btn-secondary">ABS</span>
+                    <span class="btn-primary">|x|</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputConstant('pi')">
+                    <span class="btn-secondary">π</span>
+                    <span class="btn-primary">π</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputConstant('e')">
+                    <span class="btn-secondary">e</span>
+                    <span class="btn-primary">e</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputInverse()">
+                    <span class="btn-secondary">1/x</span>
+                    <span class="btn-primary">x⁻¹</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputExp()">
+                    <span class="btn-secondary">×10ˣ</span>
+                    <span class="btn-primary">EXP</span>
+                </button>
+                <button class="btn btn-sci" onclick="calc.inputAns()">
+                    <span class="btn-secondary">ANS</span>
+                    <span class="btn-primary">Ans</span>
+                </button>
+                
+                <!-- Row 4: Memory Functions -->
+                <button class="btn btn-mem" onclick="calc.memoryClear()">
+                    <span class="btn-primary">MC</span>
+                </button>
+                <button class="btn btn-mem" onclick="calc.memoryRecall()">
+                    <span class="btn-primary">MR</span>
+                </button>
+                <button class="btn btn-mem" onclick="calc.memoryAdd()">
+                    <span class="btn-primary">M+</span>
+                </button>
+                <button class="btn btn-mem" onclick="calc.memorySubtract()">
+                    <span class="btn-primary">M−</span>
+                </button>
+                <button class="btn btn-clear" onclick="calc.clearAll()">
+                    <span class="btn-primary">AC</span>
+                </button>
+                <button class="btn btn-clear" onclick="calc.backspace()">
+                    <span class="btn-primary">DEL</span>
+                </button>
+                
+                <!-- Row 5: Numbers and Operations -->
+                <button class="btn btn-num" onclick="calc.inputNumber('7')">7</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('8')">8</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('9')">9</button>
+                <button class="btn btn-op" onclick="calc.inputOperator('÷')">÷</button>
+                <button class="btn btn-op" onclick="calc.inputParenthesis('(')">(</button>
+                <button class="btn btn-op" onclick="calc.inputParenthesis(')')">)</button>
+                
+                <button class="btn btn-num" onclick="calc.inputNumber('4')">4</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('5')">5</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('6')">6</button>
+                <button class="btn btn-op" onclick="calc.inputOperator('×')">×</button>
+                <button class="btn btn-op" onclick="calc.inputPercent()">%</button>
+                <button class="btn btn-op" onclick="calc.inputFraction()">a/b</button>
+                
+                <button class="btn btn-num" onclick="calc.inputNumber('1')">1</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('2')">2</button>
+                <button class="btn btn-num" onclick="calc.inputNumber('3')">3</button>
+                <button class="btn btn-op" onclick="calc.inputOperator('-')">−</button>
+                <button class="btn btn-num" onclick="calc.toggleSign()">±</button>
+                <button class="btn btn-num" onclick="calc.inputDecimal()">.</button>
+                
+                <button class="btn btn-num btn-zero" onclick="calc.inputNumber('0')">0</button>
+                <button class="btn btn-op" onclick="calc.inputOperator('+')">+</button>
+                <button class="btn btn-equals" onclick="calc.calculate()">=</button>
+            </div>
+            
+            <!-- History Panel -->
+            <div class="history-panel" id="historyPanel">
+                <div class="history-header">
+                    <span>HISTORY</span>
+                    <button onclick="calc.clearHistory()">Clear All</button>
+                </div>
+                <div class="history-list" id="historyList"></div>
+            </div>
+        </div>
+        
+        <!-- Settings Modal -->
+        <div class="settings-modal" id="settingsModal">
+            <div class="settings-content">
+                <h3>SETTINGS</h3>
+                <div class="setting-item">
+                    <label>Angle Mode:</label>
+                    <select id="angleModeSelect">
+                        <option value="DEG">DEG</option>
+                        <option value="RAD">RAD</option>
+                        <option value="GRAD">GRAD</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label>Precision:</label>
+                    <select id="precisionSelect">
+                        <option value="6">6 digits</option>
+                        <option value="8">8 digits</option>
+                        <option value="10" selected>10 digits</option>
+                        <option value="12">12 digits</option>
+                    </select>
+                </div>
+                <div class="setting-item">
+                    <label>Sound:</label>
+                    <input type="checkbox" id="soundToggle" checked>
+                </div>
+                <div class="setting-item">
+                    <label>Haptic:</label>
+                    <input type="checkbox" id="hapticToggle" checked>
+                </div>
+                <button class="btn-close" onclick="calc.closeSettings()">CLOSE</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
