@@ -1,17 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-tap-highlight-color: transparent;
 }
 
 body {
-    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%);
+    background-color: #060913;
+    background-image: 
+        radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.18) 0%, transparent 45%),
+        radial-gradient(circle at 85% 85%, rgba(6, 182, 212, 0.16) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.8) 0%, #060913 100%);
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
     padding: 20px;
+    color: #f8fafc;
 }
 
 .page-container {
@@ -19,75 +27,128 @@ body {
     width: 100%;
     display: flex;
     justify-content: center;
+    align-items: center;
 }
 
+/* Main Calculator Glass Shell */
 .calculator-body {
-    background: linear-gradient(180deg, #d4d4d8 0%, #c8c8cc 100%);
-    border-radius: 20px;
-    padding: 20px;
+    background: rgba(15, 23, 42, 0.78);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border-radius: 28px;
+    padding: 22px;
+    border: 1px solid rgba(148, 163, 184, 0.16);
     box-shadow: 
-        0 20px 60px rgba(0, 0, 0, 0.5),
-        0 0 0 2px #a0a0a4,
-        inset 0 2px 4px rgba(255, 255, 255, 0.6),
-        inset 0 -2px 4px rgba(0, 0, 0, 0.1);
-    max-width: 480px;
+        0 30px 70px -15px rgba(0, 0, 0, 0.8),
+        0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+        0 1px 0 rgba(255, 255, 255, 0.12) inset;
+    max-width: 470px;
     width: 100%;
+    position: relative;
+    overflow: hidden;
 }
 
+/* Top subtle accent line */
+.calculator-body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.8), rgba(6, 182, 212, 0.8), transparent);
+}
+
+/* Header */
 .calc-header {
-    text-align: center;
-    margin-bottom: 15px;
-    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 14px;
+    padding: 2px;
 }
 
 .brand-text {
-    font-size: 16px;
-    font-weight: bold;
-    color: #4a4a4a;
-    letter-spacing: 2px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #94a3b8;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    background: rgba(148, 163, 184, 0.08);
+    padding: 5px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.14);
 }
 
-/* LCD Display */
+/* Display Screen */
 .lcd-display {
-    background: linear-gradient(180deg, #c8d8c0 0%, #b8c8b0 100%);
-    border-radius: 10px;
-    padding: 15px;
-    margin-bottom: 15px;
+    background: linear-gradient(180deg, #070b14 0%, #0b1120 100%);
+    border-radius: 18px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+    border: 1px solid rgba(56, 189, 248, 0.18);
     box-shadow: 
-        inset 0 2px 8px rgba(0, 0, 0, 0.3),
-        0 1px 2px rgba(255, 255, 255, 0.5);
+        inset 0 4px 20px rgba(0, 0, 0, 0.65),
+        0 1px 0 rgba(255, 255, 255, 0.06);
+    position: relative;
 }
 
 .lcd-indicators {
     display: flex;
     gap: 8px;
-    margin-bottom: 8px;
-    min-height: 18px;
+    margin-bottom: 10px;
+    min-height: 20px;
+    align-items: center;
 }
 
 .lcd-indicator {
-    font-size: 10px;
-    font-weight: bold;
-    color: #555;
-    background: rgba(0, 0, 0, 0.05);
-    padding: 2px 6px;
-    border-radius: 3px;
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    padding: 2px 8px;
+    border-radius: 6px;
     display: none;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
 }
 
 .lcd-indicator.active {
     display: inline-block;
 }
 
+#shiftIndicator {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+    border-color: rgba(251, 191, 36, 0.35);
+    box-shadow: 0 0 12px rgba(251, 191, 36, 0.2);
+}
+
+#alphaIndicator {
+    color: #c084fc;
+    background: rgba(192, 132, 252, 0.12);
+    border-color: rgba(192, 132, 252, 0.35);
+    box-shadow: 0 0 12px rgba(192, 132, 252, 0.2);
+}
+
+#memoryIndicator {
+    color: #34d399;
+    background: rgba(52, 211, 153, 0.12);
+    border-color: rgba(52, 211, 153, 0.35);
+}
+
 .lcd-expression {
+    font-family: 'JetBrains Mono', monospace;
     font-size: 14px;
-    color: #666;
+    color: #64748b;
     text-align: right;
-    min-height: 20px;
+    min-height: 22px;
     overflow-x: auto;
     white-space: nowrap;
-    margin-bottom: 5px;
+    margin-bottom: 4px;
     scrollbar-width: none;
+    letter-spacing: 0.5px;
 }
 
 .lcd-expression::-webkit-scrollbar {
@@ -95,14 +156,17 @@ body {
 }
 
 .lcd-result {
-    font-size: 32px;
-    font-weight: bold;
-    color: #2a2a2a;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 34px;
+    font-weight: 700;
+    color: #f8fafc;
     text-align: right;
-    min-height: 40px;
+    min-height: 42px;
     overflow-x: auto;
     white-space: nowrap;
     scrollbar-width: none;
+    letter-spacing: -0.5px;
+    text-shadow: 0 0 24px rgba(248, 250, 252, 0.15);
 }
 
 .lcd-result::-webkit-scrollbar {
@@ -114,131 +178,230 @@ body {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 /* Keypad Grid */
 .keypad {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
-    gap: 6px;
+    gap: 7px;
 }
 
-/* Button Styles */
+/* Base Button Style */
 .btn {
-    background: linear-gradient(180deg, #f0f0f2 0%, #e0e0e4 100%);
-    border: none;
-    border-radius: 8px;
-    padding: 10px 4px;
+    background: linear-gradient(180deg, #182235 0%, #131b2b 100%);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    border-radius: 12px;
+    padding: 8px 4px;
     cursor: pointer;
-    box-shadow: 
-        0 2px 4px rgba(0, 0, 0, 0.3),
-        inset 0 1px 2px rgba(255, 255, 255, 0.9),
-        inset 0 -1px 2px rgba(0, 0, 0, 0.1);
-    transition: all 0.1s ease;
+    color: #e2e8f0;
+    transition: all 0.14s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
-    min-height: 44px;
+    min-height: 46px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 
+        0 2px 5px rgba(0, 0, 0, 0.35),
+        0 1px 0 rgba(255, 255, 255, 0.06) inset;
+    user-select: none;
 }
 
 .btn:hover {
-    background: linear-gradient(180deg, #f5f5f7 0%, #e8e8ec 100%);
+    background: linear-gradient(180deg, #212e46 0%, #192338 100%);
+    border-color: rgba(148, 163, 184, 0.25);
+    transform: translateY(-1px);
     box-shadow: 
-        0 3px 6px rgba(0, 0, 0, 0.4),
-        inset 0 1px 2px rgba(255, 255, 255, 0.9),
-        inset 0 -1px 2px rgba(0, 0, 0, 0.1);
+        0 5px 12px rgba(0, 0, 0, 0.45),
+        0 1px 0 rgba(255, 255, 255, 0.1) inset;
 }
 
 .btn:active {
-    transform: translateY(2px);
-    box-shadow: 
-        0 1px 2px rgba(0, 0, 0, 0.2),
-        inset 0 2px 4px rgba(0, 0, 0, 0.15);
+    transform: translateY(1px) scale(0.97);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.4) inset;
 }
 
 .btn-secondary {
     display: block;
-    font-size: 8px;
-    color: #888;
+    font-size: 8.5px;
+    font-weight: 600;
+    color: #64748b;
     text-align: center;
     margin-bottom: 2px;
     min-height: 10px;
+    letter-spacing: 0.2px;
 }
 
 .btn-primary {
     display: block;
-    font-size: 14px;
+    font-size: 13.5px;
     font-weight: 600;
-    color: #333;
+    color: #f1f5f9;
     text-align: center;
 }
 
+/* Mode Buttons (SHIFT / ALPHA / MODE / REPLAY) */
 .btn-mode {
-    background: linear-gradient(180deg, #ffdd99 0%, #f0cc88 100%);
+    background: linear-gradient(180deg, rgba(99, 102, 241, 0.14) 0%, rgba(79, 70, 229, 0.08) 100%);
+    border: 1px solid rgba(99, 102, 241, 0.3);
+    min-height: 42px;
+    border-radius: 11px;
+}
+
+.btn-mode .btn-secondary {
+    color: #818cf8;
+    opacity: 0.8;
 }
 
 .btn-mode .btn-primary {
-    color: #cc6600;
+    color: #c7d2fe;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
 }
 
+.btn-mode:hover {
+    background: linear-gradient(180deg, rgba(99, 102, 241, 0.24) 0%, rgba(79, 70, 229, 0.14) 100%);
+    border-color: rgba(129, 140, 248, 0.5);
+}
+
+/* Active SHIFT / ALPHA visual feedback */
+.calculator-body:has(#shiftIndicator.active) #shiftBtn {
+    background: linear-gradient(180deg, rgba(251, 191, 36, 0.25), rgba(245, 158, 11, 0.12));
+    border-color: rgba(251, 191, 36, 0.6);
+    box-shadow: 0 0 16px rgba(251, 191, 36, 0.25);
+}
+
+.calculator-body:has(#alphaIndicator.active) #alphaBtn {
+    background: linear-gradient(180deg, rgba(192, 132, 252, 0.25), rgba(168, 85, 247, 0.12));
+    border-color: rgba(192, 132, 252, 0.6);
+    box-shadow: 0 0 16px rgba(192, 132, 252, 0.25);
+}
+
+/* Scientific Keys */
 .btn-sci {
-    background: linear-gradient(180deg, #e0e0e4 0%, #d0d0d4 100%);
+    background: linear-gradient(180deg, #1b2438 0%, #151c2c 100%);
 }
 
+.btn-sci .btn-primary {
+    color: #e2e8f0;
+}
+
+/* Memory Keys */
 .btn-mem {
-    background: linear-gradient(180deg, #d8d8dc 0%, #c8c8cc 100%);
+    background: linear-gradient(180deg, rgba(168, 85, 247, 0.14) 0%, rgba(126, 34, 206, 0.08) 100%);
+    border-color: rgba(168, 85, 247, 0.25);
 }
 
+.btn-mem .btn-primary {
+    color: #d8b4fe;
+    font-size: 12.5px;
+    font-weight: 700;
+}
+
+.btn-mem:hover {
+    background: linear-gradient(180deg, rgba(168, 85, 247, 0.24) 0%, rgba(126, 34, 206, 0.14) 100%);
+    border-color: rgba(192, 132, 252, 0.45);
+}
+
+/* Number Keys */
 .btn-num {
-    background: linear-gradient(180deg, #f8f8fa 0%, #eeeeF0 100%);
+    background: linear-gradient(180deg, #232f45 0%, #1a2436 100%);
+    border-color: rgba(148, 163, 184, 0.18);
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.btn-num:hover {
+    background: linear-gradient(180deg, #2c3b56 0%, #202d43 100%);
+    border-color: rgba(56, 189, 248, 0.35);
 }
 
 .btn-num .btn-primary {
     font-size: 18px;
-    font-weight: bold;
-    color: #1a1a1a;
+    font-weight: 700;
+    color: #ffffff;
 }
 
+/* Operator Keys */
 .btn-op {
-    background: linear-gradient(180deg, #cce0f0 0%, #bcd0e0 100%);
+    background: linear-gradient(180deg, rgba(14, 165, 233, 0.16) 0%, rgba(2, 132, 199, 0.09) 100%);
+    border-color: rgba(56, 189, 248, 0.3);
 }
 
 .btn-op .btn-primary {
-    color: #225588;
-    font-size: 16px;
-    font-weight: bold;
+    color: #38bdf8;
+    font-size: 17px;
+    font-weight: 700;
 }
 
+.btn-op:hover {
+    background: linear-gradient(180deg, rgba(14, 165, 233, 0.26) 0%, rgba(2, 132, 199, 0.16) 100%);
+    border-color: rgba(56, 189, 248, 0.55);
+    box-shadow: 0 4px 14px rgba(14, 165, 233, 0.2);
+}
+
+/* Clear / Delete Keys */
 .btn-clear {
-    background: linear-gradient(180deg, #ffcccc 0%, #f0bbbb 100%);
+    background: linear-gradient(180deg, rgba(244, 63, 94, 0.16) 0%, rgba(225, 29, 72, 0.09) 100%);
+    border-color: rgba(244, 63, 94, 0.32);
 }
 
 .btn-clear .btn-primary {
-    color: #cc0000;
-    font-weight: bold;
+    color: #fb7185;
+    font-weight: 700;
+    font-size: 13px;
 }
 
+.btn-clear:hover {
+    background: linear-gradient(180deg, rgba(244, 63, 94, 0.26) 0%, rgba(225, 29, 72, 0.16) 100%);
+    border-color: rgba(251, 113, 133, 0.55);
+}
+
+/* Equals Button */
 .btn-equals {
-    background: linear-gradient(180deg, #ffcc66 0%, #f0bb55 100%);
-    grid-column: span 1;
+    background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+    border: 1px solid rgba(129, 140, 248, 0.5);
+    box-shadow: 
+        0 6px 20px rgba(14, 165, 233, 0.35),
+        inset 0 1px 0 rgba(255, 255, 255, 0.3);
 }
 
 .btn-equals .btn-primary {
-    color: #cc6600;
+    color: #ffffff;
     font-size: 20px;
-    font-weight: bold;
+    font-weight: 700;
 }
 
+.btn-equals:hover {
+    background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+    box-shadow: 0 8px 26px rgba(56, 189, 248, 0.5);
+}
+
+/* Balanced Bottom Row (2 + 2 + 2 = 6 columns) */
 .btn-zero {
+    grid-column: span 2;
+}
+
+.btn-zero + .btn-op {
+    grid-column: span 2;
+}
+
+.btn-equals {
     grid-column: span 2;
 }
 
 /* History Panel */
 .history-panel {
     display: none;
-    background: #e0e0e4;
-    border-radius: 10px;
-    padding: 10px;
-    margin-top: 15px;
+    background: rgba(9, 14, 26, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    border-radius: 14px;
+    padding: 12px;
+    margin-top: 14px;
     max-height: 200px;
     overflow-y: auto;
 }
@@ -252,56 +415,77 @@ body {
     justify-content: space-between;
     align-items: center;
     padding-bottom: 8px;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12);
     margin-bottom: 8px;
 }
 
 .history-header span {
-    font-size: 14px;
-    font-weight: bold;
-    color: #555;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #94a3b8;
 }
 
 .history-header button {
-    background: #ff4444;
-    color: white;
-    border: none;
-    padding: 4px 8px;
-    border-radius: 4px;
+    background: rgba(244, 63, 94, 0.16);
+    color: #fb7185;
+    border: 1px solid rgba(244, 63, 94, 0.3);
+    padding: 4px 10px;
+    border-radius: 6px;
     cursor: pointer;
-    font-size: 11px;
+    font-size: 10px;
+    font-weight: 600;
+    transition: all 0.15s;
+}
+
+.history-header button:hover {
+    background: rgba(244, 63, 94, 0.28);
 }
 
 .history-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 6px;
-    border-bottom: 1px solid #ddd;
+    padding: 7px 8px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.08);
     cursor: pointer;
-    font-size: 13px;
+    font-size: 12.5px;
+    border-radius: 6px;
+    transition: background 0.15s;
+    gap: 8px;
 }
 
 .history-item:hover {
-    background: #f0f0f4;
+    background: rgba(148, 163, 184, 0.1);
 }
 
 .history-item .expr {
-    color: #666;
+    color: #64748b;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11.5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .history-item .result {
-    color: #333;
-    font-weight: bold;
+    color: #38bdf8;
+    font-weight: 600;
+    font-family: 'JetBrains Mono', monospace;
 }
 
 .history-item .delete-btn {
     background: none;
     border: none;
-    color: #ff4444;
+    color: #64748b;
     cursor: pointer;
-    font-size: 14px;
+    font-size: 15px;
     padding: 0 4px;
+    transition: color 0.15s;
+}
+
+.history-item .delete-btn:hover {
+    color: #fb7185;
 }
 
 /* Settings Modal */
@@ -312,10 +496,12 @@ body {
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.5);
+    background: rgba(3, 7, 18, 0.75);
+    backdrop-filter: blur(8px);
     z-index: 1000;
     align-items: center;
     justify-content: center;
+    padding: 20px;
 }
 
 .settings-modal.visible {
@@ -323,65 +509,95 @@ body {
 }
 
 .settings-content {
-    background: #e8e8ec;
-    border-radius: 15px;
-    padding: 20px;
-    min-width: 280px;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    background: #0f172a;
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 20px;
+    padding: 22px;
+    min-width: 290px;
+    max-width: 340px;
+    width: 100%;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75);
 }
 
 .settings-content h3 {
     text-align: center;
-    margin-bottom: 15px;
-    color: #333;
+    margin-bottom: 16px;
+    color: #f8fafc;
+    font-size: 14px;
+    letter-spacing: 1.5px;
 }
 
 .setting-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 10px 0;
-    padding: 5px 0;
+    margin: 12px 0;
+    padding: 8px 10px;
+    background: rgba(30, 41, 59, 0.5);
+    border-radius: 10px;
+    border: 1px solid rgba(148, 163, 184, 0.08);
 }
 
 .setting-item label {
-    color: #555;
-    font-size: 14px;
+    color: #cbd5e1;
+    font-size: 13px;
+    font-weight: 500;
 }
 
-.setting-item select,
+.setting-item select {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    outline: none;
+}
+
 .setting-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #38bdf8;
     cursor: pointer;
 }
 
 .btn-close {
     display: block;
     width: 100%;
-    padding: 10px;
-    background: #667eea;
+    padding: 11px;
+    background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
     color: white;
     border: none;
-    border-radius: 6px;
+    border-radius: 10px;
     cursor: pointer;
-    font-size: 14px;
-    margin-top: 15px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-top: 16px;
+    transition: opacity 0.15s, transform 0.15s;
 }
 
-/* Responsive Design */
+.btn-close:hover {
+    opacity: 0.92;
+    transform: translateY(-1px);
+}
+
+/* Responsive */
 @media (max-width: 520px) {
     .calculator-body {
-        padding: 12px;
-        border-radius: 15px;
+        padding: 14px;
+        border-radius: 22px;
     }
     
     .keypad {
-        gap: 4px;
+        gap: 5px;
     }
     
     .btn {
-        padding: 8px 2px;
-        min-height: 38px;
-        border-radius: 6px;
+        padding: 6px 2px;
+        min-height: 40px;
+        border-radius: 9px;
     }
     
     .btn-primary {
@@ -389,34 +605,43 @@ body {
     }
     
     .btn-secondary {
-        font-size: 7px;
+        font-size: 7.5px;
+    }
+    
+    .btn-num {
+        font-size: 16px;
     }
     
     .lcd-result {
-        font-size: 24px;
+        font-size: 26px;
     }
     
     .lcd-expression {
-        font-size: 12px;
+        font-size: 12.5px;
     }
 }
 
 @media (max-width: 380px) {
     .keypad {
-        gap: 3px;
+        gap: 4px;
     }
     
     .btn {
-        padding: 6px 1px;
-        min-height: 32px;
-        border-radius: 5px;
+        padding: 5px 1px;
+        min-height: 35px;
+        border-radius: 8px;
     }
     
     .btn-primary {
-        font-size: 10px;
+        font-size: 10.5px;
     }
     
-    .btn-num .btn-primary {
+    .btn-num {
         font-size: 14px;
+    }
+    
+    .btn-zero + .btn-op,
+    .btn-equals {
+        grid-column: span 2;
     }
 }
