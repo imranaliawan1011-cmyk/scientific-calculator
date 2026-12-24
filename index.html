@@ -1,11 +1,74 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- Basic Meta Tags -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Scientific Calculator</title>
+
+    <!-- SEO Title -->
+    <title>Free Online Scientific Calculator – Trigonometry, Logarithms & More</title>
+
+    <!-- SEO Description -->
+    <meta name="description" content="Use our free online scientific calculator for trigonometry, logarithms, square roots, powers, factorials, memory functions and more. No login required.">
+
+    <!-- Search Engine Instructions -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://imranaliawan1011-cmyk.github.io/scientific-calculator/">
+
+    <!-- Browser Theme -->
+    <meta name="theme-color" content="#111827">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Free Online Scientific Calculator">
+    <meta property="og:description" content="Calculate with trigonometry, logarithms, powers, roots and more using our free online scientific calculator.">
+    <meta property="og:url" content="https://imranaliawan1011-cmyk.github.io/scientific-calculator/">
+    <meta property="og:site_name" content="Scientific Calculator">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Free Online Scientific Calculator">
+    <meta name="twitter:description" content="A free scientific calculator with advanced mathematical functions. No login required.">
+
+    <!-- Website Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Scientific Calculator",
+        "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/",
+        "description": "A free online scientific calculator featuring trigonometry, logarithms, powers, roots, factorials, memory functions and calculation history.",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "featureList": [
+            "Trigonometric functions",
+            "Inverse trigonometric functions",
+            "Hyperbolic functions",
+            "Logarithms and natural logarithms",
+            "Square roots",
+            "Powers and factorials",
+            "Mathematical constants",
+            "Memory functions",
+            "Calculation history",
+            "Degree, Radian and Grad modes",
+            "Custom calculation precision"
+        ]
+    }
+    </script>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="page-container">
         <div class="calculator-body">
@@ -13,7 +76,7 @@
             <div class="calc-header">
                 <span class="brand-text">SCIENTIFIC CALCULATOR</span>
             </div>
-            
+
             <!-- LCD Display -->
             <div class="lcd-display">
                 <div class="lcd-indicators">
@@ -25,7 +88,7 @@
                 <div class="lcd-expression" id="expressionDisplay">0</div>
                 <div class="lcd-result" id="resultDisplay"></div>
             </div>
-            
+
             <!-- Mode Buttons Row -->
             <div class="mode-row">
                 <button class="btn-mode" id="shiftBtn" onclick="calc.toggleShift()">
@@ -45,7 +108,7 @@
                     <span class="btn-primary">REPLAY</span>
                 </button>
             </div>
-            
+
             <!-- Scientific Functions Grid -->
             <div class="keypad">
                 <!-- Row 1: Trigonometric Functions -->
@@ -73,7 +136,7 @@
                     <span class="btn-secondary">tanh⁻¹</span>
                     <span class="btn-primary">tanh</span>
                 </button>
-                
+
                 <!-- Row 2: More Scientific Functions -->
                 <button class="btn btn-sci" onclick="calc.inputFunction('log')">
                     <span class="btn-secondary">10ˣ</span>
@@ -99,7 +162,7 @@
                     <span class="btn-secondary">x!</span>
                     <span class="btn-primary">!</span>
                 </button>
-                
+
                 <!-- Row 3: Constants and Functions -->
                 <button class="btn btn-sci" onclick="calc.inputFunction('abs')">
                     <span class="btn-secondary">ABS</span>
@@ -125,7 +188,7 @@
                     <span class="btn-secondary">ANS</span>
                     <span class="btn-primary">Ans</span>
                 </button>
-                
+
                 <!-- Row 4: Memory Functions -->
                 <button class="btn btn-mem" onclick="calc.memoryClear()">
                     <span class="btn-primary">MC</span>
@@ -145,7 +208,7 @@
                 <button class="btn btn-clear" onclick="calc.backspace()">
                     <span class="btn-primary">DEL</span>
                 </button>
-                
+
                 <!-- Row 5: Numbers and Operations -->
                 <button class="btn btn-num" onclick="calc.inputNumber('7')">7</button>
                 <button class="btn btn-num" onclick="calc.inputNumber('8')">8</button>
@@ -153,26 +216,26 @@
                 <button class="btn btn-op" onclick="calc.inputOperator('÷')">÷</button>
                 <button class="btn btn-op" onclick="calc.inputParenthesis('(')">(</button>
                 <button class="btn btn-op" onclick="calc.inputParenthesis(')')">)</button>
-                
+
                 <button class="btn btn-num" onclick="calc.inputNumber('4')">4</button>
                 <button class="btn btn-num" onclick="calc.inputNumber('5')">5</button>
                 <button class="btn btn-num" onclick="calc.inputNumber('6')">6</button>
                 <button class="btn btn-op" onclick="calc.inputOperator('×')">×</button>
                 <button class="btn btn-op" onclick="calc.inputPercent()">%</button>
                 <button class="btn btn-op" onclick="calc.inputFraction()">a/b</button>
-                
+
                 <button class="btn btn-num" onclick="calc.inputNumber('1')">1</button>
                 <button class="btn btn-num" onclick="calc.inputNumber('2')">2</button>
                 <button class="btn btn-num" onclick="calc.inputNumber('3')">3</button>
                 <button class="btn btn-op" onclick="calc.inputOperator('-')">−</button>
                 <button class="btn btn-num" onclick="calc.toggleSign()">±</button>
                 <button class="btn btn-num" onclick="calc.inputDecimal()">.</button>
-                
+
                 <button class="btn btn-num btn-zero" onclick="calc.inputNumber('0')">0</button>
                 <button class="btn btn-op" onclick="calc.inputOperator('+')">+</button>
                 <button class="btn btn-equals" onclick="calc.calculate()">=</button>
             </div>
-            
+
             <!-- History Panel -->
             <div class="history-panel" id="historyPanel">
                 <div class="history-header">
@@ -182,7 +245,7 @@
                 <div class="history-list" id="historyList"></div>
             </div>
         </div>
-        
+
         <!-- Settings Modal -->
         <div class="settings-modal" id="settingsModal">
             <div class="settings-content">
@@ -216,7 +279,8 @@
             </div>
         </div>
     </div>
-    
+
+    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
