@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Title -->
+    <title>About Us – Free Online Scientific Calculator</title>
+
+    <!-- SEO Description -->
+    <meta name="description" content="Learn about our free online scientific calculator, its supported functions, browser-based design, local history, and privacy-conscious user experience.">
+
+    <!-- Search Engine Instructions -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://imranaliawan1011-cmyk.github.io/scientific-calculator/about.html">
+
+    <!-- Browser Theme -->
+    <meta name="theme-color" content="#111827">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Us – Free Online Scientific Calculator">
+    <meta property="og:description" content="Discover the purpose, features, and browser-based design of our free online scientific calculator.">
+    <meta property="og:url" content="https://imranaliawan1011-cmyk.github.io/scientific-calculator/about.html">
+    <meta property="og:site_name" content="Scientific Calculator">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="About Us – Free Online Scientific Calculator">
+    <meta name="twitter:description" content="Learn about the features and purpose of our free scientific calculator.">
+
+    <!-- About Page Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "name": "About Us – Scientific Calculator",
+        "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/about.html",
+        "description": "An About Us page for a free online scientific calculator featuring trigonometry, logarithms, powers, roots, factorials, memory functions, calculation history, angle modes, precision settings, and keyboard support.",
+        "inLanguage": "en",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Scientific Calculator",
+            "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/"
+        },
+        "about": {
+            "@type": "WebApplication",
+            "name": "Scientific Calculator",
+            "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            },
+            "featureList": [
+                "Basic arithmetic operations",
+                "Trigonometric functions",
+                "Inverse trigonometric functions",
+                "Hyperbolic functions",
+                "Logarithms and natural logarithms",
+                "Square roots and cube roots",
+                "Powers and factorials",
+                "Mathematical constants",
+                "Memory functions",
+                "Calculation history",
+                "Degree, Radian and Grad modes",
+                "Custom calculation precision",
+                "Keyboard support"
+            ]
+        }
+    }
+    </script>
+
+    <!-- Fonts: same families used by the calculator -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- About Page CSS: scoped with about- prefixes -->
+    <style>
+        :root {
+            --about-bg: #060913;
+            --about-surface: rgba(15, 23, 42, 0.78);
+            --about-surface-2: rgba(18, 28, 48, 0.86);
+            --about-border: rgba(148, 163, 184, 0.16);
+            --about-border-strong: rgba(148, 163, 184, 0.26);
+            --about-text: #f8fafc;
+            --about-muted: #94a3b8;
+            --about-soft: #cbd5e1;
+            --about-cyan: #38bdf8;
+            --about-indigo: #6366f1;
+            --about-purple: #c084fc;
+            --about-amber: #fbbf24;
+            --about-radius: 24px;
+            --about-max: 1120px;
+            --about-shadow:
+                0 30px 70px -15px rgba(0, 0, 0, 0.8),
+                0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+                0 1px 0 rgba(255, 255, 255, 0.12) inset;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: var(--about-bg);
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(6, 182, 212, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.8) 0%, #060913 100%);
+            color: var(--about-text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--about-cyan);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        .about-skip-link {
+            position: absolute;
+            left: 16px;
+            top: -100px;
+            z-index: 1000;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: #0f172a;
+            color: #fff;
+            border: 1px solid var(--about-border-strong);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: top 0.2s ease;
+        }
+
+        .about-skip-link:focus {
+            top: 16px;
+        }
+
+        /* Header / Navigation */
+        .about-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(6, 9, 19, 0.74);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .about-nav-wrap {
+            position: relative;
+            max-width: var(--about-max);
+            margin: 0 auto;
+            padding: 13px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .about-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            min-width: 0;
+        }
+
+        .about-brand-mark {
+            width: 36px;
+            height: 36px;
+            flex: 0 0 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.95), rgba(6, 182, 212, 0.9));
+            color: #fff;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow:
+                0 6px 18px rgba(14, 165, 233, 0.28),
+                inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+
+        .about-brand-text {
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .about-nav {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .about-nav a {
+            padding: 9px 14px;
+            border-radius: 999px;
+            color: var(--about-soft);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+            border: 1px solid transparent;
+        }
+
+        .about-nav a:hover {
+            background: rgba(148, 163, 184, 0.1);
+            color: #fff;
+        }
+
+        .about-nav a[aria-current="page"] {
+            background: rgba(99, 102, 241, 0.16);
+            border-color: rgba(99, 102, 241, 0.35);
+            color: #c7d2fe;
+        }
+
+        .about-nav-toggle {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            min-height: 40px;
+            padding: 8px 14px;
+            border-radius: 10px;
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid var(--about-border-strong);
+            color: #e2e8f0;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.16s ease, border-color 0.16s ease;
+        }
+
+        .about-nav-toggle:hover {
+            background: rgba(30, 41, 59, 0.9);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+
+        /* Shared Section Layout */
+        .about-main {
+            display: block;
+        }
+
+        .about-section {
+            max-width: var(--about-max);
+            margin: 0 auto;
+            padding: 34px 20px;
+        }
+
+        .about-section-head {
+            max-width: 780px;
+            margin: 0 auto 26px;
+            text-align: center;
+        }
+
+        .about-eyebrow {
+            display: inline-block;
+            margin-bottom: 10px;
+            color: var(--about-cyan);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .about-section-head h2 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: clamp(1.65rem, 3vw, 2.35rem);
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+        }
+
+        .about-section-head p {
+            margin: 0;
+            color: var(--about-muted);
+            font-size: 0.98rem;
+        }
+
+        /* Hero */
+        .about-hero {
+            max-width: var(--about-max);
+            margin: 0 auto;
+            padding: 56px 20px 26px;
+        }
+
+        .about-hero-inner {
+            position: relative;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 48px 28px;
+            text-align: center;
+            border-radius: 32px;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.86), rgba(15, 23, 42, 0.64));
+            border: 1px solid var(--about-border);
+            box-shadow: var(--about-shadow);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+
+        .about-hero-inner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.9), rgba(6, 182, 212, 0.9), transparent);
+        }
+
+        .about-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.08);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            color: #94a3b8;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .about-hero h1 {
+            margin: 0 auto 16px;
+            max-width: 780px;
+            color: #fff;
+            font-size: clamp(2rem, 5.2vw, 3.5rem);
+            line-height: 1.05;
+            letter-spacing: -0.045em;
+            font-weight: 800;
+        }
+
+        .about-gradient-text {
+            background: linear-gradient(90deg, #818cf8 0%, #38bdf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .about-hero-lead {
+            max-width: 680px;
+            margin: 0 auto 26px;
+            color: var(--about-soft);
+            font-size: clamp(0.96rem, 1.5vw, 1.06rem);
+        }
+
+        .about-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .about-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 11px 20px;
+            border-radius: 12px;
+            border: 1px solid transparent;
+            text-decoration: none;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.1px;
+            cursor: pointer;
+            transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+        }
+
+        .about-btn-primary {
+            background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+            border-color: rgba(129, 140, 248, 0.5);
+            color: #fff;
+            box-shadow:
+                0 6px 20px rgba(14, 165, 233, 0.35),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        .about-btn-primary:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+            box-shadow: 0 10px 28px rgba(56, 189, 248, 0.45);
+        }
+
+        .about-btn-ghost {
+            background: rgba(148, 163, 184, 0.08);
+            border-color: var(--about-border-strong);
+            color: #e2e8f0;
+        }
+
+        .about-btn-ghost:hover {
+            transform: translateY(-2px);
+            background: rgba(148, 163, 184, 0.14);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+
+        .about-hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .about-hero-meta span {
+            display: inline-flex;
+            align-items: center;
+            min-height: 30px;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            color: #bae6fd;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* About Cards */
+        .about-grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .about-card {
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(180deg, rgba(24, 34, 53, 0.86), rgba(19, 27, 43, 0.78));
+            border: 1px solid var(--about-border);
+            box-shadow:
+                0 10px 28px rgba(0, 0, 0, 0.28),
+                0 1px 0 rgba(255, 255, 255, 0.05) inset;
+            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .about-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(56, 189, 248, 0.28);
+            box-shadow:
+                0 16px 36px rgba(0, 0, 0, 0.36),
+                0 0 0 1px rgba(56, 189, 248, 0.08) inset;
+        }
+
+        .about-card h3 {
+            margin: 0 0 8px;
+            color: #f1f5f9;
+            font-size: 1.03rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        .about-card p {
+            margin: 0;
+            color: var(--about-muted);
+            font-size: 0.93rem;
+        }
+
+        /* Features */
+        .about-feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 14px;
+        }
+
+        .about-feature-card {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 18px;
+            border-radius: 18px;
+            background: linear-gradient(180deg, rgba(22, 32, 51, 0.86), rgba(17, 25, 41, 0.78));
+            border: 1px solid var(--about-border);
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22);
+            transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+        }
+
+        .about-feature-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(99, 102, 241, 0.38);
+            background: linear-gradient(180deg, rgba(28, 39, 61, 0.9), rgba(19, 28, 46, 0.82));
+        }
+
+        .about-feature-icon {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.24);
+            color: var(--about-cyan);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1;
+            box-shadow: 0 0 18px rgba(56, 189, 248, 0.08);
+        }
+
+        .about-feature-card:nth-child(3n + 2) .about-feature-icon {
+            background: rgba(192, 132, 252, 0.1);
+            border-color: rgba(192, 132, 252, 0.26);
+            color: var(--about-purple);
+        }
+
+        .about-feature-card:nth-child(3n + 3) .about-feature-icon {
+            background: rgba(251, 191, 36, 0.08);
+            border-color: rgba(251, 191, 36, 0.22);
+            color: var(--about-amber);
+        }
+
+        .about-feature-card h3 {
+            margin: 0;
+            color: #f1f5f9;
+            font-size: 0.98rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        .about-feature-card p {
+            margin: 0;
+            color: var(--about-muted);
+            font-size: 0.88rem;
+            line-height: 1.55;
+        }
+
+        /* Goal */
+        .about-goal-card {
+            position: relative;
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 24px;
+            padding: 28px;
+            border-radius: 26px;
+            background:
+                linear-gradient(135deg, rgba(79, 70, 229, 0.2), rgba(14, 165, 233, 0.12)),
+                rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(99, 102, 241, 0.28);
+            box-shadow: var(--about-shadow);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .about-goal-card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.9), rgba(6, 182, 212, 0.9), transparent);
+        }
+
+        .about-goal-card h3 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: 1.2rem;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        .about-goal-card p {
+            margin: 0;
+            color: var(--about-soft);
+            font-size: 0.95rem;
+        }
+
+        .about-goal-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            gap: 10px;
+            align-content: start;
+        }
+
+        .about-goal-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 9px 11px;
+            border-radius: 11px;
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            color: #cbd5e1;
+            font-size: 0.88rem;
+        }
+
+        .about-goal-list .about-check {
+            flex: 0 0 auto;
+            width: 18px;
+            height: 18px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: rgba(52, 211, 153, 0.14);
+            border: 1px solid rgba(52, 211, 153, 0.32);
+            color: #34d399;
+            font-size: 10px;
+            font-weight: 800;
+            line-height: 1;
+        }
+
+        /* Privacy / UX */
+        .about-privacy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+        }
+
+        .about-privacy-card {
+            padding: 20px;
+            border-radius: 18px;
+            background: rgba(15, 23, 42, 0.64);
+            border: 1px solid var(--about-border);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+        }
+
+        .about-privacy-card h3 {
+            margin: 0 0 8px;
+            color: #f1f5f9;
+            font-size: 0.98rem;
+        }
+
+        .about-privacy-card p {
+            margin: 0;
+            color: var(--about-muted);
+            font-size: 0.88rem;
+        }
+
+        .about-privacy-note {
+            margin: 16px auto 0;
+            max-width: 900px;
+            padding: 12px 16px;
+            border-radius: 12px;
+            background: rgba(56, 189, 248, 0.06);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            color: #bae6fd;
+            font-size: 0.84rem;
+            text-align: center;
+        }
+
+        /* CTA */
+        .about-cta {
+            max-width: var(--about-max);
+            margin: 0 auto;
+            padding: 28px 20px 44px;
+        }
+
+        .about-cta-inner {
+            position: relative;
+            overflow: hidden;
+            padding: 42px 24px;
+            text-align: center;
+            border-radius: 28px;
+            background:
+                linear-gradient(135deg, rgba(79, 70, 229, 0.24), rgba(14, 165, 233, 0.18)),
+                rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            box-shadow:
+                0 24px 60px rgba(0, 0, 0, 0.55),
+                0 1px 0 rgba(255, 255, 255, 0.08) inset;
+        }
+
+        .about-cta-inner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12%;
+            right: 12%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.95), rgba(6, 182, 212, 0.95), transparent);
+        }
+
+        .about-cta h2 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: clamp(1.55rem, 3vw, 2.2rem);
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+        }
+
+        .about-cta p {
+            max-width: 620px;
+            margin: 0 auto 22px;
+            color: var(--about-soft);
+            font-size: 0.96rem;
+        }
+
+        /* Footer */
+        .about-footer {
+            border-top: 1px solid rgba(148, 163, 184, 0.12);
+            background: rgba(6, 9, 19, 0.78);
+        }
+
+        .about-footer-inner {
+            max-width: var(--about-max);
+            margin: 0 auto;
+            padding: 34px 20px 22px;
+        }
+
+        .about-footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 0.8fr 0.8fr;
+            gap: 28px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .about-footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .about-footer-brand .about-brand-mark {
+            width: 32px;
+            height: 32px;
+            flex-basis: 32px;
+            font-size: 16px;
+        }
+
+        .about-footer-desc {
+            max-width: 430px;
+            margin: 0;
+            color: var(--about-muted);
+            font-size: 0.88rem;
+        }
+
+        .about-footer-col h3 {
+            margin: 0 0 10px;
+            color: #cbd5e1;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        .about-footer-links {
+            display: grid;
+            gap: 7px;
+        }
+
+        .about-footer-links a {
+            color: var(--about-muted);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: color 0.15s ease;
+        }
+
+        .about-footer-links a:hover {
+            color: var(--about-cyan);
+        }
+
+        .about-footer-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-top: 18px;
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        .about-footer-bottom a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        .about-footer-bottom a:hover {
+            color: var(--about-cyan);
+        }
+
+        /* Responsive */
+        @media (max-width: 860px) {
+            .about-privacy-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-goal-card {
+                grid-template-columns: 1fr;
+            }
+
+            .about-footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-footer-brand-col {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .about-nav-toggle {
+                display: inline-flex;
+            }
+
+            .about-nav {
+                position: absolute;
+                top: calc(100% + 8px);
+                left: 20px;
+                right: 20px;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 4px;
+                padding: 10px;
+                border-radius: 16px;
+                background: rgba(9, 14, 26, 0.97);
+                border: 1px solid var(--about-border-strong);
+                box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
+                backdrop-filter: blur(18px);
+                -webkit-backdrop-filter: blur(18px);
+            }
+
+            .about-nav.is-open {
+                display: flex;
+            }
+
+            .about-nav a {
+                width: 100%;
+                padding: 11px 12px;
+                border-radius: 10px;
+            }
+
+            .about-hero {
+                padding-top: 36px;
+            }
+
+            .about-hero-inner {
+                padding: 34px 20px;
+                border-radius: 24px;
+            }
+
+            .about-grid-2 {
+                grid-template-columns: 1fr;
+            }
+
+            .about-section {
+                padding: 26px 16px;
+            }
+
+            .about-cta {
+                padding: 20px 16px 34px;
+            }
+
+            .about-cta-inner {
+                padding: 32px 18px;
+                border-radius: 22px;
+            }
+
+            .about-footer-inner {
+                padding: 28px 16px 20px;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .about-brand-text {
+                font-size: 10.5px;
+                letter-spacing: 1.1px;
+            }
+
+            .about-brand-mark {
+                width: 33px;
+                height: 33px;
+                flex-basis: 33px;
+                font-size: 16px;
+            }
+
+            .about-hero h1 {
+                font-size: clamp(1.85rem, 9vw, 2.55rem);
+            }
+
+            .about-hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .about-btn {
+                width: 100%;
+            }
+
+            .about-goal-card {
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            .about-footer-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .about-footer-brand-col {
+                grid-column: auto;
+            }
+
+            .about-footer-bottom {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="about-skip-link" href="#aboutMain">Skip to main content</a>
+
+    <!-- Navigation Header -->
+    <header class="about-header" role="banner">
+        <div class="about-nav-wrap">
+            <a class="about-brand" href="index.html" aria-label="Scientific Calculator home">
+                <span class="about-brand-mark" aria-hidden="true">∑</span>
+                <span class="about-brand-text">Scientific Calculator</span>
+            </a>
+
+            <button
+                class="about-nav-toggle"
+                id="aboutNavToggle"
+                type="button"
+                aria-controls="aboutNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation menu"
+            >
+                Menu
+            </button>
+
+            <nav class="about-nav" id="aboutNav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html" aria-current="page">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="about-main" id="aboutMain">
+        <!-- Hero Section -->
+        <section class="about-hero" aria-labelledby="aboutHeroTitle">
+            <div class="about-hero-inner">
+                <span class="about-badge">ABOUT OUR PROJECT</span>
+
+                <h1 id="aboutHeroTitle">
+                    A free <span class="about-gradient-text">scientific calculator</span> built for everyday math.
+                </h1>
+
+                <p class="about-hero-lead">
+                    Scientific Calculator is a browser-based utility designed for students, learners, and anyone who
+                    needs quick access to trigonometry, logarithms, powers, roots, memory functions, and calculation
+                    history without creating an account.
+                </p>
+
+                <div class="about-hero-actions">
+                    <a class="about-btn about-btn-primary" href="index.html">Use Scientific Calculator</a>
+                    <a class="about-btn about-btn-ghost" href="#aboutFeatures">Explore features</a>
+                </div>
+
+                <div class="about-hero-meta" aria-label="Calculator highlights">
+                    <span>No login required</span>
+                    <span>Runs in your browser</span>
+                    <span>DEG · RAD · GRAD</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Scientific Calculator -->
+        <section class="about-section" id="aboutCalculator" aria-labelledby="aboutCalculatorTitle">
+            <div class="about-section-head">
+                <span class="about-eyebrow">ABOUT SCIENTIFIC CALCULATOR</span>
+                <h2 id="aboutCalculatorTitle">A practical calculator for learning and daily use</h2>
+                <p>
+                    The calculator combines a familiar scientific keypad with a modern, responsive interface that works
+                    on desktop and mobile browsers.
+                </p>
+            </div>
+
+            <div class="about-grid-2">
+                <article class="about-card">
+                    <h3>What it is</h3>
+                    <p>
+                        Scientific Calculator is a free online tool for performing basic arithmetic and common
+                        scientific calculations. It includes trigonometric and hyperbolic functions, logarithms, roots,
+                        powers, factorials, constants, memory keys, and a calculation history panel.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <h3>Why it was developed</h3>
+                    <p>
+                        The goal was to provide a clean, accessible calculator that opens directly in the browser. It
+                        avoids unnecessary complexity while still offering the functions students and general users
+                        commonly need.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <h3>How it helps students</h3>
+                    <p>
+                        Students can practise trigonometry in degree, radian, or grad mode, evaluate logarithms and
+                        powers, use factorials, and review previous calculations from the history panel. The Ans key
+                        also makes it easier to reuse the last result.
+                    </p>
+                </article>
+
+                <article class="about-card">
+                    <h3>Why it is useful every day</h3>
+                    <p>
+                        For everyday calculations, the calculator supports percentages, parentheses, sign changes,
+                        decimals, memory storage, and basic keyboard shortcuts. It is designed to be quick to open and
+                        simple to operate.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="about-section" id="aboutFeatures" aria-labelledby="aboutFeaturesTitle">
+            <div class="about-section-head">
+                <span class="about-eyebrow">FEATURES</span>
+                <h2 id="aboutFeaturesTitle">Functions supported by the calculator</h2>
+                <p>
+                    These are the capabilities implemented in the current Scientific Calculator source code.
+                </p>
+            </div>
+
+            <div class="about-feature-grid">
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">+−×÷</span>
+                    <h3>Basic Arithmetic Operations</h3>
+                    <p>Addition, subtraction, multiplication, division, parentheses, percentages, decimals, and sign toggling.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">sin</span>
+                    <h3>Trigonometric Functions</h3>
+                    <p>Sine, cosine, and tangent with Degree, Radian, and Grad angle modes.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">sin⁻¹</span>
+                    <h3>Inverse Trigonometric Functions</h3>
+                    <p>Inverse sine, cosine, and tangent are available through the SHIFT key.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">sinh</span>
+                    <h3>Hyperbolic Functions</h3>
+                    <p>Hyperbolic sine, cosine, and tangent, plus inverse hyperbolic functions via SHIFT.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">log</span>
+                    <h3>Logarithms and Natural Logarithms</h3>
+                    <p>Base-10 logarithm and natural logarithm, with 10ˣ and eˣ available through SHIFT.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">√∛</span>
+                    <h3>Square Roots and Cube Roots</h3>
+                    <p>Square root on the main key and cube root through the SHIFT function.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">x!</span>
+                    <h3>Powers and Factorials</h3>
+                    <p>Square, cube, arbitrary powers with xʸ, and factorials for non-negative whole numbers.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">π e</span>
+                    <h3>Mathematical Constants</h3>
+                    <p>Insert π and e directly into expressions for faster scientific calculations.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">M</span>
+                    <h3>Memory Functions</h3>
+                    <p>MC, MR, M+, and M− keys with an on-screen memory indicator when a value is stored.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">HIST</span>
+                    <h3>Calculation History</h3>
+                    <p>The last 20 calculations are saved in browser storage and can be replayed, deleted, or cleared.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">DEG</span>
+                    <h3>Degree, Radian and Grad Modes</h3>
+                    <p>Switch angle modes from Settings to match trigonometric problems and classroom conventions.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">10</span>
+                    <h3>Calculation Precision Settings</h3>
+                    <p>Choose 6, 8, 10, or 12 digits of displayed precision from the Settings panel.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">⌨</span>
+                    <h3>Keyboard Support</h3>
+                    <p>Use number keys, +, -, *, /, Enter or =, Backspace, Escape, parentheses, decimal, %, and ^.</p>
+                </article>
+
+                <article class="about-feature-card">
+                    <span class="about-feature-icon" aria-hidden="true">|x|</span>
+                    <h3>Additional Scientific Tools</h3>
+                    <p>Absolute value |x|, reciprocal x⁻¹, EXP (×10ˣ), and Ans recall for reusing the previous result.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Our Goal -->
+        <section class="about-section" id="aboutGoal" aria-labelledby="aboutGoalTitle">
+            <div class="about-section-head">
+                <span class="about-eyebrow">OUR GOAL</span>
+                <h2 id="aboutGoalTitle">Simple, accessible mathematical tools</h2>
+                <p>
+                    We want the calculator to be easy to open, easy to understand, and useful without a complicated
+                    setup.
+                </p>
+            </div>
+
+            <div class="about-goal-card">
+                <div>
+                    <h3>Free tools that work directly in the browser</h3>
+                    <p>
+                        Our goal is to provide a straightforward scientific calculator that people can use immediately.
+                        The interface is designed to stay clear on small screens while keeping scientific functions
+                        available and organised. No account is required, and the main calculator is available from the
+                        home page.
+                    </p>
+                </div>
+
+                <ul class="about-goal-list">
+                    <li>
+                        <span class="about-check" aria-hidden="true">✓</span>
+                        <span>Free to use with no login</span>
+                    </li>
+                    <li>
+                        <span class="about-check" aria-hidden="true">✓</span>
+                        <span>Responsive on desktop and mobile</span>
+                    </li>
+                    <li>
+                        <span class="about-check" aria-hidden="true">✓</span>
+                        <span>Clear scientific keypad and display</span>
+                    </li>
+                    <li>
+                        <span class="about-check" aria-hidden="true">✓</span>
+                        <span>Useful for students and everyday calculations</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Privacy and User Experience -->
+        <section class="about-section" id="aboutPrivacy" aria-labelledby="aboutPrivacyTitle">
+            <div class="about-section-head">
+                <span class="about-eyebrow">PRIVACY &amp; USER EXPERIENCE</span>
+                <h2 id="aboutPrivacyTitle">How the calculator works in your browser</h2>
+                <p>
+                    This section describes the behaviour of the supplied calculator code, without making claims beyond
+                    what the code shows.
+                </p>
+            </div>
+
+            <div class="about-privacy-grid">
+                <article class="about-privacy-card">
+                    <h3>Client-side calculations</h3>
+                    <p>
+                        Expressions are evaluated in the browser using JavaScript. The supplied script does not include
+                        a login system, an analytics script, or a backend endpoint for sending calculations.
+                    </p>
+                </article>
+
+                <article class="about-privacy-card">
+                    <h3>Local settings and history</h3>
+                    <p>
+                        Settings are stored in browser localStorage under <strong>calculatorSettings</strong>. History is
+                        stored under <strong>calculatorHistory</strong> and is limited to 20 entries. The history
+                        panel's Clear All button removes the saved history.
+                    </p>
+                </article>
+
+                <article class="about-privacy-card">
+                    <h3>Fonts and browser assets</h3>
+                    <p>
+                        The existing stylesheet loads Inter and JetBrains Mono from Google Fonts. This About page also
+                        requests the same font files. Your browser will make those font requests when loading the page.
+                    </p>
+                </article>
+            </div>
+
+            <p class="about-privacy-note">
+                The AC key clears the current expression, while Clear All in the history panel clears saved history.
+                Settings include angle mode, precision, sound, and haptic options. Sound uses the Web Audio API, and
+                haptic feedback uses <code>navigator.vibrate</code> when the browser supports it.
+            </p>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="about-cta" aria-labelledby="aboutCtaTitle">
+            <div class="about-cta-inner">
+                <h2 id="aboutCtaTitle">Ready to calculate?</h2>
+                <p>
+                    Open the free Scientific Calculator and start using trigonometry, logarithms, powers, roots,
+                    memory functions, and calculation history in your browser.
+                </p>
+                <a class="about-btn about-btn-primary" href="index.html">Use Scientific Calculator</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="about-footer" role="contentinfo">
+        <div class="about-footer-inner">
+            <div class="about-footer-grid">
+                <div class="about-footer-brand-col">
+                    <div class="about-footer-brand">
+                        <span class="about-brand-mark" aria-hidden="true">∑</span>
+                        <span>Scientific Calculator</span>
+                    </div>
+                    <p class="about-footer-desc">
+                        A free online scientific calculator for basic arithmetic, trigonometry, logarithms, powers,
+                        roots, factorials, memory functions, and calculation history.
+                    </p>
+                </div>
+
+                <div class="about-footer-col">
+                    <h3>Pages</h3>
+                    <nav class="about-footer-links" aria-label="Footer navigation">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                    </nav>
+                </div>
+
+                <div class="about-footer-col">
+                    <h3>Information</h3>
+                    <nav class="about-footer-links" aria-label="Information links">
+                        <a href="contact.html">Contact Us</a>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="about-footer-bottom">
+                <span>© 2026 Scientific Calculator. All rights reserved.</span>
+                <span>
+                    <a href="index.html">Open Calculator</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal JavaScript: mobile navigation only -->
+    <script>
+        (function () {
+            var toggle = document.getElementById('aboutNavToggle');
+            var nav = document.getElementById('aboutNav');
+
+            if (!toggle || !nav) {
+                return;
+            }
+
+            toggle.addEventListener('click', function () {
+                var isOpen = nav.classList.toggle('is-open');
+                toggle.setAttribute('aria-expanded', String(isOpen));
+            });
+
+            nav.querySelectorAll('a').forEach(function (link) {
+                link.addEventListener('click', function () {
+                    nav.classList.remove('is-open');
+                    toggle.setAttribute('aria-expanded', 'false');
+                });
+            });
+
+            document.addEventListener('keydown', function (event) {
+                if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+                    nav.classList.remove('is-open');
+                    toggle.setAttribute('aria-expanded', 'false');
+                    toggle.focus();
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
