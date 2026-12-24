@@ -1,0 +1,1796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Basic Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Title -->
+    <title>Contact Us – Scientific Calculator | Tavorynq</title>
+
+    <!-- SEO Description -->
+    <meta name="description" content="Contact Scientific Calculator by email for questions, feedback, suggestions, or issue reports. Use the mailto contact form or email tavorynq@gmail.com directly.">
+
+    <!-- Search Engine Instructions -->
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://imranaliawan1011-cmyk.github.io/scientific-calculator/contact.html">
+
+    <!-- Browser Theme -->
+    <meta name="theme-color" content="#111827">
+
+    <!-- Open Graph / Social Media SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact Us – Scientific Calculator">
+    <meta property="og:description" content="Questions, feedback, or suggestions about Scientific Calculator? Contact us by email or use the mailto contact form.">
+    <meta property="og:url" content="https://imranaliawan1011-cmyk.github.io/scientific-calculator/contact.html">
+    <meta property="og:site_name" content="Scientific Calculator">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Contact Us – Scientific Calculator">
+    <meta name="twitter:description" content="Contact Scientific Calculator by email for questions, feedback, suggestions, or issue reports.">
+
+    <!-- Contact Page Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ContactPage",
+        "name": "Contact Us – Scientific Calculator",
+        "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/contact.html",
+        "description": "Contact page for Scientific Calculator with email support, feedback options, a mailto-based contact form, and frequently asked questions.",
+        "inLanguage": "en",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Scientific Calculator",
+            "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/"
+        },
+        "about": {
+            "@type": "WebApplication",
+            "name": "Scientific Calculator",
+            "url": "https://imranaliawan1011-cmyk.github.io/scientific-calculator/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any",
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            }
+        }
+    }
+    </script>
+
+    <!-- Fonts: same families used by the calculator and About page -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Contact Page CSS: scoped with contact- prefixes -->
+    <style>
+        :root {
+            --contact-bg: #060913;
+            --contact-surface: rgba(15, 23, 42, 0.78);
+            --contact-border: rgba(148, 163, 184, 0.16);
+            --contact-border-strong: rgba(148, 163, 184, 0.26);
+            --contact-text: #f8fafc;
+            --contact-muted: #94a3b8;
+            --contact-soft: #cbd5e1;
+            --contact-cyan: #38bdf8;
+            --contact-indigo: #6366f1;
+            --contact-purple: #c084fc;
+            --contact-amber: #fbbf24;
+            --contact-radius: 24px;
+            --contact-max: 1120px;
+            --contact-shadow:
+                0 30px 70px -15px rgba(0, 0, 0, 0.8),
+                0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+                0 1px 0 rgba(255, 255, 255, 0.12) inset;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background-color: var(--contact-bg);
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(99, 102, 241, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(6, 182, 212, 0.16) 0%, transparent 45%),
+                radial-gradient(circle at 50% 50%, rgba(15, 23, 42, 0.8) 0%, #060913 100%);
+            color: var(--contact-text);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        summary:focus-visible {
+            outline: 2px solid var(--contact-cyan);
+            outline-offset: 3px;
+            border-radius: 8px;
+        }
+
+        .contact-skip-link {
+            position: absolute;
+            left: 16px;
+            top: -100px;
+            z-index: 1000;
+            padding: 10px 14px;
+            border-radius: 10px;
+            background: #0f172a;
+            color: #fff;
+            border: 1px solid var(--contact-border-strong);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+            transition: top 0.2s ease;
+        }
+
+        .contact-skip-link:focus {
+            top: 16px;
+        }
+
+        /* Header / Navigation */
+        .contact-header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(6, 9, 19, 0.74);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+
+        .contact-nav-wrap {
+            position: relative;
+            max-width: var(--contact-max);
+            margin: 0 auto;
+            padding: 13px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 18px;
+        }
+
+        .contact-brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            min-width: 0;
+        }
+
+        .contact-brand-mark {
+            width: 36px;
+            height: 36px;
+            flex: 0 0 36px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.95), rgba(6, 182, 212, 0.9));
+            color: #fff;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 18px;
+            font-weight: 700;
+            box-shadow:
+                0 6px 18px rgba(14, 165, 233, 0.28),
+                inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
+
+        .contact-brand-text {
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .contact-nav {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .contact-nav a {
+            padding: 9px 14px;
+            border-radius: 999px;
+            color: var(--contact-soft);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+            border: 1px solid transparent;
+        }
+
+        .contact-nav a:hover {
+            background: rgba(148, 163, 184, 0.1);
+            color: #fff;
+        }
+
+        .contact-nav a[aria-current="page"] {
+            background: rgba(99, 102, 241, 0.16);
+            border-color: rgba(99, 102, 241, 0.35);
+            color: #c7d2fe;
+        }
+
+        .contact-nav-toggle {
+            display: none;
+            align-items: center;
+            justify-content: center;
+            min-height: 40px;
+            padding: 8px 14px;
+            border-radius: 10px;
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid var(--contact-border-strong);
+            color: #e2e8f0;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.16s ease, border-color 0.16s ease;
+        }
+
+        .contact-nav-toggle:hover {
+            background: rgba(30, 41, 59, 0.9);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+
+        /* Shared Section Layout */
+        .contact-main {
+            display: block;
+        }
+
+        .contact-section {
+            max-width: var(--contact-max);
+            margin: 0 auto;
+            padding: 34px 20px;
+        }
+
+        .contact-section-head {
+            max-width: 780px;
+            margin: 0 auto 26px;
+            text-align: center;
+        }
+
+        .contact-eyebrow {
+            display: inline-block;
+            margin-bottom: 10px;
+            color: var(--contact-cyan);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .contact-section-head h2 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: clamp(1.65rem, 3vw, 2.35rem);
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+        }
+
+        .contact-section-head p {
+            margin: 0;
+            color: var(--contact-muted);
+            font-size: 0.98rem;
+        }
+
+        /* Hero */
+        .contact-hero {
+            max-width: var(--contact-max);
+            margin: 0 auto;
+            padding: 56px 20px 26px;
+        }
+
+        .contact-hero-inner {
+            position: relative;
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 48px 28px;
+            text-align: center;
+            border-radius: 32px;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.86), rgba(15, 23, 42, 0.64));
+            border: 1px solid var(--contact-border);
+            box-shadow: var(--contact-shadow);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+
+        .contact-hero-inner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 10%;
+            right: 10%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.9), rgba(6, 182, 212, 0.9), transparent);
+        }
+
+        .contact-badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 18px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.08);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            color: #94a3b8;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .contact-hero h1 {
+            margin: 0 auto 16px;
+            max-width: 780px;
+            color: #fff;
+            font-size: clamp(2rem, 5.2vw, 3.5rem);
+            line-height: 1.05;
+            letter-spacing: -0.045em;
+            font-weight: 800;
+        }
+
+        .contact-gradient-text {
+            background: linear-gradient(90deg, #818cf8 0%, #38bdf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .contact-hero-lead {
+            max-width: 680px;
+            margin: 0 auto 26px;
+            color: var(--contact-soft);
+            font-size: clamp(0.96rem, 1.5vw, 1.06rem);
+        }
+
+        .contact-hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 11px 20px;
+            border-radius: 12px;
+            border: 1px solid transparent;
+            text-decoration: none;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.1px;
+            cursor: pointer;
+            transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+        }
+
+        .contact-btn-primary {
+            background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+            border-color: rgba(129, 140, 248, 0.5);
+            color: #fff;
+            box-shadow:
+                0 6px 20px rgba(14, 165, 233, 0.35),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+        }
+
+        .contact-btn-primary:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+            box-shadow: 0 10px 28px rgba(56, 189, 248, 0.45);
+        }
+
+        .contact-btn-ghost {
+            background: rgba(148, 163, 184, 0.08);
+            border-color: var(--contact-border-strong);
+            color: #e2e8f0;
+        }
+
+        .contact-btn-ghost:hover {
+            transform: translateY(-2px);
+            background: rgba(148, 163, 184, 0.14);
+            border-color: rgba(56, 189, 248, 0.4);
+        }
+
+        .contact-hero-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .contact-hero-meta span {
+            display: inline-flex;
+            align-items: center;
+            min-height: 30px;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            color: #bae6fd;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        /* Contact Information Cards */
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 14px;
+        }
+
+        .contact-info-card {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 22px;
+            border-radius: 20px;
+            background: linear-gradient(180deg, rgba(24, 34, 53, 0.86), rgba(19, 27, 43, 0.78));
+            border: 1px solid var(--contact-border);
+            box-shadow:
+                0 10px 28px rgba(0, 0, 0, 0.28),
+                0 1px 0 rgba(255, 255, 255, 0.05) inset;
+            transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        .contact-info-card:hover {
+            transform: translateY(-3px);
+            border-color: rgba(56, 189, 248, 0.28);
+            box-shadow:
+                0 16px 36px rgba(0, 0, 0, 0.36),
+                0 0 0 1px rgba(56, 189, 248, 0.08) inset;
+        }
+
+        .contact-info-icon {
+            width: 44px;
+            height: 44px;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.24);
+            color: var(--contact-cyan);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1;
+            box-shadow: 0 0 18px rgba(56, 189, 248, 0.08);
+        }
+
+        .contact-info-card:nth-child(2) .contact-info-icon {
+            background: rgba(192, 132, 252, 0.1);
+            border-color: rgba(192, 132, 252, 0.26);
+            color: var(--contact-purple);
+        }
+
+        .contact-info-card:nth-child(3) .contact-info-icon {
+            background: rgba(251, 191, 36, 0.08);
+            border-color: rgba(251, 191, 36, 0.22);
+            color: var(--contact-amber);
+        }
+
+        .contact-info-card h3 {
+            margin: 0 0 4px;
+            color: #f1f5f9;
+            font-size: 1rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        .contact-info-card p {
+            margin: 0;
+            color: var(--contact-muted);
+            font-size: 0.89rem;
+        }
+
+        .contact-info-link {
+            display: inline-block;
+            margin-top: 8px;
+            color: var(--contact-cyan);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            word-break: break-word;
+        }
+
+        .contact-info-link:hover {
+            text-decoration: underline;
+        }
+
+        .contact-info-url {
+            margin-top: 6px !important;
+            color: #64748b !important;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px !important;
+            word-break: break-all;
+        }
+
+        /* Contact Form */
+        .contact-form-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr);
+            gap: 16px;
+            align-items: start;
+        }
+
+        .contact-form-card {
+            padding: 24px;
+            border-radius: 22px;
+            background: linear-gradient(180deg, rgba(24, 34, 53, 0.86), rgba(19, 27, 43, 0.78));
+            border: 1px solid var(--contact-border);
+            box-shadow: var(--contact-shadow);
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 16px;
+        }
+
+        .contact-field-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .contact-field {
+            display: grid;
+            gap: 6px;
+        }
+
+        .contact-field label {
+            color: #cbd5e1;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .contact-required {
+            color: #fb7185;
+        }
+
+        .contact-field input,
+        .contact-field textarea {
+            width: 100%;
+            background: linear-gradient(180deg, #070b14 0%, #0b1120 100%);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            border-radius: 12px;
+            padding: 12px 14px;
+            color: #f8fafc;
+            font: inherit;
+            font-size: 14px;
+            line-height: 1.5;
+            transition: border-color 0.16s ease, box-shadow 0.16s ease;
+            box-shadow: inset 0 3px 12px rgba(0, 0, 0, 0.45);
+        }
+
+        .contact-field input::placeholder,
+        .contact-field textarea::placeholder {
+            color: #64748b;
+        }
+
+        .contact-field input:focus,
+        .contact-field textarea:focus {
+            outline: none;
+            border-color: rgba(56, 189, 248, 0.65);
+            box-shadow:
+                inset 0 3px 12px rgba(0, 0, 0, 0.45),
+                0 0 0 3px rgba(56, 189, 248, 0.14);
+        }
+
+        .contact-field input[aria-invalid="true"],
+        .contact-field textarea[aria-invalid="true"] {
+            border-color: rgba(251, 113, 133, 0.7);
+            box-shadow:
+                inset 0 3px 12px rgba(0, 0, 0, 0.45),
+                0 0 0 3px rgba(244, 63, 94, 0.12);
+        }
+
+        .contact-field textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .contact-error {
+            margin: 0;
+            color: #fb7185;
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.4;
+        }
+
+        .contact-error:empty {
+            display: none;
+        }
+
+        .contact-form-actions {
+            display: grid;
+            gap: 10px;
+        }
+
+        .contact-submit {
+            width: 100%;
+            min-height: 48px;
+            padding: 12px 18px;
+            border: 1px solid rgba(129, 140, 248, 0.5);
+            border-radius: 12px;
+            background: linear-gradient(135deg, #4f46e5 0%, #0ea5e9 100%);
+            color: #fff;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            cursor: pointer;
+            box-shadow:
+                0 6px 20px rgba(14, 165, 233, 0.35),
+                inset 0 1px 0 rgba(255, 255, 255, 0.3);
+            transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+        }
+
+        .contact-submit:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(135deg, #6366f1 0%, #38bdf8 100%);
+            box-shadow: 0 10px 28px rgba(56, 189, 248, 0.45);
+        }
+
+        .contact-submit:active {
+            transform: translateY(0);
+        }
+
+        .contact-form-note {
+            margin: 0;
+            color: #64748b;
+            font-size: 12.5px;
+            line-height: 1.55;
+            text-align: center;
+        }
+
+        .contact-form-status {
+            padding: 14px 16px;
+            border-radius: 12px;
+            background: rgba(56, 189, 248, 0.08);
+            border: 1px solid rgba(56, 189, 248, 0.26);
+            color: #bae6fd;
+            font-size: 13px;
+            line-height: 1.55;
+        }
+
+        .contact-form-status[hidden] {
+            display: none;
+        }
+
+        .contact-form-status p {
+            margin: 0;
+        }
+
+        .contact-form-status p + p {
+            margin-top: 6px;
+        }
+
+        .contact-form-status a {
+            color: var(--contact-cyan);
+            font-weight: 700;
+            word-break: break-word;
+        }
+
+        .contact-form-aside {
+            display: grid;
+            gap: 14px;
+        }
+
+        .contact-aside-card {
+            padding: 20px;
+            border-radius: 20px;
+            background: rgba(15, 23, 42, 0.64);
+            border: 1px solid var(--contact-border);
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+        }
+
+        .contact-aside-card h3 {
+            margin: 0 0 8px;
+            color: #f1f5f9;
+            font-size: 0.98rem;
+            line-height: 1.3;
+        }
+
+        .contact-aside-card p {
+            margin: 0;
+            color: var(--contact-muted);
+            font-size: 0.88rem;
+        }
+
+        .contact-aside-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            gap: 10px;
+        }
+
+        .contact-aside-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            color: #cbd5e1;
+            font-size: 0.88rem;
+            line-height: 1.5;
+        }
+
+        .contact-step {
+            flex: 0 0 auto;
+            width: 22px;
+            height: 22px;
+            display: grid;
+            place-items: center;
+            border-radius: 7px;
+            background: rgba(99, 102, 241, 0.14);
+            border: 1px solid rgba(99, 102, 241, 0.3);
+            color: #c7d2fe;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 11px;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .contact-direct-email {
+            display: inline-block;
+            margin-top: 8px;
+            color: var(--contact-cyan);
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 0.96rem;
+            word-break: break-word;
+        }
+
+        .contact-direct-email:hover {
+            text-decoration: underline;
+        }
+
+        .contact-aside-note {
+            margin-top: 10px !important;
+            padding-top: 10px;
+            border-top: 1px solid rgba(148, 163, 184, 0.1);
+            color: #64748b !important;
+            font-size: 12px !important;
+        }
+
+        /* FAQ */
+        .contact-faq-list {
+            display: grid;
+            gap: 10px;
+            max-width: 860px;
+            margin: 0 auto;
+        }
+
+        .contact-faq-item {
+            border-radius: 16px;
+            background: rgba(15, 23, 42, 0.64);
+            border: 1px solid var(--contact-border);
+            overflow: hidden;
+            transition: border-color 0.18s ease, background 0.18s ease;
+        }
+
+        .contact-faq-item:hover {
+            border-color: rgba(56, 189, 248, 0.28);
+        }
+
+        .contact-faq-item summary {
+            position: relative;
+            cursor: pointer;
+            list-style: none;
+            padding: 16px 48px 16px 18px;
+            color: #f1f5f9;
+            font-size: 0.95rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .contact-faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .contact-faq-item summary::after {
+            content: '+';
+            position: absolute;
+            right: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 26px;
+            height: 26px;
+            display: grid;
+            place-items: center;
+            border-radius: 8px;
+            background: rgba(56, 189, 248, 0.1);
+            border: 1px solid rgba(56, 189, 248, 0.22);
+            color: var(--contact-cyan);
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 15px;
+            font-weight: 700;
+            transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+        }
+
+        .contact-faq-item[open] summary::after {
+            content: '−';
+            background: rgba(99, 102, 241, 0.16);
+            border-color: rgba(99, 102, 241, 0.35);
+            color: #c7d2fe;
+        }
+
+        .contact-faq-answer {
+            padding: 0 18px 18px;
+            color: var(--contact-muted);
+            font-size: 0.9rem;
+        }
+
+        .contact-faq-answer p {
+            margin: 0;
+        }
+
+        /* Tavorynq / Additional Contact Information */
+        .contact-brand-card {
+            display: grid;
+            grid-template-columns: 1.25fr 0.75fr;
+            gap: 22px;
+            align-items: center;
+            padding: 26px;
+            border-radius: 24px;
+            background:
+                linear-gradient(135deg, rgba(79, 70, 229, 0.18), rgba(14, 165, 233, 0.12)),
+                rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(99, 102, 241, 0.28);
+            box-shadow: var(--contact-shadow);
+        }
+
+        .contact-brand-card h3 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: 1.15rem;
+            line-height: 1.3;
+            letter-spacing: -0.02em;
+        }
+
+        .contact-brand-card p {
+            margin: 0;
+            color: var(--contact-soft);
+            font-size: 0.93rem;
+        }
+
+        .contact-brand-action {
+            display: grid;
+            gap: 6px;
+            padding: 16px;
+            border-radius: 16px;
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .contact-brand-label {
+            color: #64748b;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+        }
+
+        .contact-brand-action .contact-direct-email {
+            margin-top: 0;
+        }
+
+        /* CTA */
+        .contact-cta {
+            max-width: var(--contact-max);
+            margin: 0 auto;
+            padding: 28px 20px 44px;
+        }
+
+        .contact-cta-inner {
+            position: relative;
+            overflow: hidden;
+            padding: 42px 24px;
+            text-align: center;
+            border-radius: 28px;
+            background:
+                linear-gradient(135deg, rgba(79, 70, 229, 0.24), rgba(14, 165, 233, 0.18)),
+                rgba(15, 23, 42, 0.78);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            box-shadow:
+                0 24px 60px rgba(0, 0, 0, 0.55),
+                0 1px 0 rgba(255, 255, 255, 0.08) inset;
+        }
+
+        .contact-cta-inner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 12%;
+            right: 12%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(99, 102, 241, 0.95), rgba(6, 182, 212, 0.95), transparent);
+        }
+
+        .contact-cta h2 {
+            margin: 0 0 10px;
+            color: #fff;
+            font-size: clamp(1.55rem, 3vw, 2.2rem);
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+        }
+
+        .contact-cta p {
+            max-width: 620px;
+            margin: 0 auto 22px;
+            color: var(--contact-soft);
+            font-size: 0.96rem;
+        }
+
+        /* Footer */
+        .contact-footer {
+            border-top: 1px solid rgba(148, 163, 184, 0.12);
+            background: rgba(6, 9, 19, 0.78);
+        }
+
+        .contact-footer-inner {
+            max-width: var(--contact-max);
+            margin: 0 auto;
+            padding: 34px 20px 22px;
+        }
+
+        .contact-footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 0.8fr 0.8fr;
+            gap: 28px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .contact-footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: #e2e8f0;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .contact-footer-brand .contact-brand-mark {
+            width: 32px;
+            height: 32px;
+            flex-basis: 32px;
+            font-size: 16px;
+        }
+
+        .contact-footer-desc {
+            max-width: 430px;
+            margin: 0;
+            color: var(--contact-muted);
+            font-size: 0.88rem;
+        }
+
+        .contact-footer-col h3 {
+            margin: 0 0 10px;
+            color: #cbd5e1;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+        }
+
+        .contact-footer-links {
+            display: grid;
+            gap: 7px;
+        }
+
+        .contact-footer-links a {
+            color: var(--contact-muted);
+            text-decoration: none;
+            font-size: 0.88rem;
+            transition: color 0.15s ease;
+        }
+
+        .contact-footer-links a:hover {
+            color: var(--contact-cyan);
+        }
+
+        .contact-footer-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding-top: 18px;
+            color: #64748b;
+            font-size: 12px;
+        }
+
+        .contact-footer-bottom a {
+            color: #94a3b8;
+            text-decoration: none;
+        }
+
+        .contact-footer-bottom a:hover {
+            color: var(--contact-cyan);
+        }
+
+        /* Responsive */
+        @media (max-width: 900px) {
+            .contact-form-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-brand-card {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 860px) {
+            .contact-footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .contact-footer-brand-col {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .contact-nav-toggle {
+                display: inline-flex;
+            }
+
+            .contact-nav {
+                position: absolute;
+                top: calc(100% + 8px);
+                left: 20px;
+                right: 20px;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 4px;
+                padding: 10px;
+                border-radius: 16px;
+                background: rgba(9, 14, 26, 0.97);
+                border: 1px solid var(--contact-border-strong);
+                box-shadow: 0 22px 50px rgba(0, 0, 0, 0.6);
+                backdrop-filter: blur(18px);
+                -webkit-backdrop-filter: blur(18px);
+            }
+
+            .contact-nav.is-open {
+                display: flex;
+            }
+
+            .contact-nav a {
+                width: 100%;
+                padding: 11px 12px;
+                border-radius: 10px;
+            }
+
+            .contact-hero {
+                padding-top: 36px;
+            }
+
+            .contact-hero-inner {
+                padding: 34px 20px;
+                border-radius: 24px;
+            }
+
+            .contact-section {
+                padding: 26px 16px;
+            }
+
+            .contact-cta {
+                padding: 20px 16px 34px;
+            }
+
+            .contact-cta-inner {
+                padding: 32px 18px;
+                border-radius: 22px;
+            }
+
+            .contact-footer-inner {
+                padding: 28px 16px 20px;
+            }
+        }
+
+        @media (max-width: 620px) {
+            .contact-field-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 520px) {
+            .contact-brand-text {
+                font-size: 10.5px;
+                letter-spacing: 1.1px;
+            }
+
+            .contact-brand-mark {
+                width: 33px;
+                height: 33px;
+                flex-basis: 33px;
+                font-size: 16px;
+            }
+
+            .contact-hero h1 {
+                font-size: clamp(1.85rem, 9vw, 2.55rem);
+            }
+
+            .contact-hero-actions {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .contact-btn {
+                width: 100%;
+            }
+
+            .contact-form-card {
+                padding: 18px;
+                border-radius: 18px;
+            }
+
+            .contact-brand-card {
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            .contact-footer-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .contact-footer-brand-col {
+                grid-column: auto;
+            }
+
+            .contact-footer-bottom {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <a class="contact-skip-link" href="#contactMain">Skip to main content</a>
+
+    <!-- Navigation Header -->
+    <header class="contact-header" role="banner">
+        <div class="contact-nav-wrap">
+            <a class="contact-brand" href="index.html" aria-label="Scientific Calculator home">
+                <span class="contact-brand-mark" aria-hidden="true">∑</span>
+                <span class="contact-brand-text">Scientific Calculator</span>
+            </a>
+
+            <button
+                class="contact-nav-toggle"
+                id="contactNavToggle"
+                type="button"
+                aria-controls="contactNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation menu"
+            >
+                Menu
+            </button>
+
+            <nav class="contact-nav" id="contactNav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-main" id="contactMain">
+        <!-- Hero Section -->
+        <section class="contact-hero" aria-labelledby="contactHeroTitle">
+            <div class="contact-hero-inner">
+                <span class="contact-badge">CONTACT US</span>
+
+                <h1 id="contactHeroTitle">
+                    Get in <span class="contact-gradient-text">Touch</span>
+                </h1>
+
+                <p class="contact-hero-lead">
+                    Have a question about Scientific Calculator, a suggestion for improvement, or feedback about the
+                    website? You can contact the project by email or use the form below to prepare a message in your
+                    email application.
+                </p>
+
+                <div class="contact-hero-actions">
+                    <a class="contact-btn contact-btn-primary" href="mailto:tavorynq@gmail.com">Email Us</a>
+                    <a class="contact-btn contact-btn-ghost" href="index.html">Use Scientific Calculator</a>
+                </div>
+
+                <div class="contact-hero-meta" aria-label="Contact page highlights">
+                    <span>Email: tavorynq@gmail.com</span>
+                    <span>No login required</span>
+                    <span>Free to use</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Information Cards -->
+        <section class="contact-section" id="contactOptions" aria-labelledby="contactOptionsTitle">
+            <div class="contact-section-head">
+                <span class="contact-eyebrow">CONTACT OPTIONS</span>
+                <h2 id="contactOptionsTitle">Ways to reach us</h2>
+                <p>
+                    These are the available ways to get in touch about Scientific Calculator.
+                </p>
+            </div>
+
+            <div class="contact-info-grid">
+                <article class="contact-info-card">
+                    <span class="contact-info-icon" aria-hidden="true">@</span>
+                    <div>
+                        <h3>Email Support</h3>
+                        <p>For questions, feedback, or issue reports, email us directly.</p>
+                        <a class="contact-info-link" href="mailto:tavorynq@gmail.com">tavorynq@gmail.com</a>
+                    </div>
+                </article>
+
+                <article class="contact-info-card">
+                    <span class="contact-info-icon" aria-hidden="true">WWW</span>
+                    <div>
+                        <h3>Website</h3>
+                        <p>Open the Scientific Calculator homepage and start calculating.</p>
+                        <a class="contact-info-link" href="index.html">Open Scientific Calculator</a>
+                        <p class="contact-info-url">imranaliawan1011-cmyk.github.io/scientific-calculator/</p>
+                    </div>
+                </article>
+
+                <article class="contact-info-card">
+                    <span class="contact-info-icon" aria-hidden="true">✎</span>
+                    <div>
+                        <h3>Feedback &amp; Suggestions</h3>
+                        <p>Share ideas for improving the calculator or suggest a new feature.</p>
+                        <a class="contact-info-link" href="mailto:tavorynq@gmail.com?subject=Feedback%20%26%20Suggestions">Send feedback by email</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Form -->
+        <section class="contact-section" id="contactFormSection" aria-labelledby="contactFormTitle">
+            <div class="contact-section-head">
+                <span class="contact-eyebrow">CONTACT FORM</span>
+                <h2 id="contactFormTitle">Send a message</h2>
+                <p>
+                    Complete the form below to prepare an email draft. The website does not send or store the message;
+                    your email application will open so you can review and send it yourself.
+                </p>
+            </div>
+
+            <div class="contact-form-layout">
+                <div class="contact-form-card">
+                    <!--
+                        mailto fallback action for browsers without JavaScript.
+                        With JavaScript enabled, the script validates the fields,
+                        builds a mailto draft, and opens the visitor's email app.
+                    -->
+                    <form
+                        class="contact-form"
+                        id="contactForm"
+                        action="mailto:tavorynq@gmail.com"
+                        method="post"
+                        enctype="text/plain"
+                        novalidate
+                    >
+                        <div class="contact-field-row">
+                            <div class="contact-field">
+                                <label for="contactName">
+                                    Full Name <span class="contact-required" aria-hidden="true">*</span>
+                                </label>
+                                <input
+                                    id="contactName"
+                                    name="name"
+                                    type="text"
+                                    autocomplete="name"
+                                    placeholder="Your full name"
+                                    maxlength="100"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="contactNameError"
+                                >
+                                <p class="contact-error" id="contactNameError" role="alert"></p>
+                            </div>
+
+                            <div class="contact-field">
+                                <label for="contactEmail">
+                                    Email Address <span class="contact-required" aria-hidden="true">*</span>
+                                </label>
+                                <input
+                                    id="contactEmail"
+                                    name="email"
+                                    type="email"
+                                    autocomplete="email"
+                                    placeholder="you@example.com"
+                                    maxlength="254"
+                                    required
+                                    aria-required="true"
+                                    aria-describedby="contactEmailError"
+                                >
+                                <p class="contact-error" id="contactEmailError" role="alert"></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="contactSubject">
+                                Subject <span class="contact-required" aria-hidden="true">*</span>
+                            </label>
+                            <input
+                                id="contactSubject"
+                                name="subject"
+                                type="text"
+                                autocomplete="off"
+                                placeholder="What is your message about?"
+                                maxlength="150"
+                                required
+                                aria-required="true"
+                                aria-describedby="contactSubjectError"
+                            >
+                            <p class="contact-error" id="contactSubjectError" role="alert"></p>
+                        </div>
+
+                        <div class="contact-field">
+                            <label for="contactMessage">
+                                Message <span class="contact-required" aria-hidden="true">*</span>
+                            </label>
+                            <textarea
+                                id="contactMessage"
+                                name="message"
+                                autocomplete="off"
+                                placeholder="Write your message here..."
+                                maxlength="3000"
+                                required
+                                aria-required="true"
+                                aria-describedby="contactMessageError"
+                            ></textarea>
+                            <p class="contact-error" id="contactMessageError" role="alert"></p>
+                        </div>
+
+                        <div class="contact-form-actions">
+                            <button class="contact-submit" type="submit">Open Email Draft</button>
+                            <p class="contact-form-note">
+                                This form opens your email app with a pre-filled draft. The website does not send or
+                                store your message. You must press Send in your email app to deliver it.
+                            </p>
+                        </div>
+
+                        <div
+                            class="contact-form-status"
+                            id="contactFormStatus"
+                            role="status"
+                            aria-live="polite"
+                            hidden
+                        >
+                            <p id="contactFormStatusText">
+                                Your email application should now open with a pre-filled draft. Please review the draft
+                                and send it from your email app.
+                            </p>
+                            <p>
+                                If your email app does not open, use the direct email link:
+                                <a href="mailto:tavorynq@gmail.com">tavorynq@gmail.com</a>.
+                            </p>
+                        </div>
+                    </form>
+                </div>
+
+                <aside class="contact-form-aside" aria-label="Contact form instructions">
+                    <div class="contact-aside-card">
+                        <h3>How this form works</h3>
+                        <ol class="contact-aside-list">
+                            <li>
+                                <span class="contact-step" aria-hidden="true">1</span>
+                                <span>Fill in your name, email address, subject, and message.</span>
+                            </li>
+                            <li>
+                                <span class="contact-step" aria-hidden="true">2</span>
+                                <span>Click <strong>Open Email Draft</strong>.</span>
+                            </li>
+                            <li>
+                                <span class="contact-step" aria-hidden="true">3</span>
+                                <span>Review the draft in your email application and press Send.</span>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="contact-aside-card">
+                        <h3>Prefer to email directly?</h3>
+                        <p>You can contact us at:</p>
+                        <a class="contact-direct-email" href="mailto:tavorynq@gmail.com">tavorynq@gmail.com</a>
+                        <p class="contact-aside-note">
+                            The website is hosted on GitHub Pages and does not have a backend contact system. The form
+                            prepares an email draft in your own email application. Long messages may be truncated by
+                            some email applications.
+                        </p>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="contact-section" id="contactFaq" aria-labelledby="contactFaqTitle">
+            <div class="contact-section-head">
+                <span class="contact-eyebrow">FAQ</span>
+                <h2 id="contactFaqTitle">Frequently asked questions</h2>
+                <p>
+                    Quick answers based on the current Scientific Calculator implementation.
+                </p>
+            </div>
+
+            <div class="contact-faq-list">
+                <details class="contact-faq-item">
+                    <summary>Is the Scientific Calculator free?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            Yes. The calculator is free to use, and the page does not require a login or account.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="contact-faq-item">
+                    <summary>Do I need to create an account?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            No. There is no login or registration system. Settings and calculation history are stored
+                            locally in your browser.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="contact-faq-item">
+                    <summary>Which mathematical functions are supported?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            The calculator supports basic arithmetic, parentheses, percentages, sine, cosine, tangent,
+                            inverse trigonometric functions via SHIFT, hyperbolic and inverse hyperbolic functions,
+                            base-10 logarithm, natural logarithm, square root, cube root, square, cube, arbitrary
+                            powers, factorials, π, e, absolute value, reciprocal, EXP, Ans, and memory functions
+                            (MC, MR, M+, M−). It also supports Degree, Radian, and Grad angle modes, precision settings,
+                            calculation history, and keyboard input.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="contact-faq-item">
+                    <summary>How can I report a problem?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            Email <a href="mailto:tavorynq@gmail.com">tavorynq@gmail.com</a> with a description of the
+                            issue. If possible, include the expression you entered, the result you expected, and the
+                            device or browser you are using. The calculator does not have a built-in issue tracker or
+                            backend reporting system.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="contact-faq-item">
+                    <summary>How can I suggest a new feature?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            Email <a href="mailto:tavorynq@gmail.com?subject=Feature%20Suggestion">tavorynq@gmail.com</a>
+                            with the subject “Feature Suggestion” and describe the function or improvement you would
+                            like to see.
+                        </p>
+                    </div>
+                </details>
+
+                <details class="contact-faq-item">
+                    <summary>Where is my calculation history stored?</summary>
+                    <div class="contact-faq-answer">
+                        <p>
+                            History is stored in your browser’s localStorage under the key
+                            <strong>calculatorHistory</strong>. The calculator keeps up to 20 entries. You can clear it
+                            with the Clear All button in the History panel or by clearing your browser data. Settings
+                            are stored separately under <strong>calculatorSettings</strong>.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Additional Contact Information -->
+        <section class="contact-section" id="contactBrand" aria-labelledby="contactBrandTitle">
+            <div class="contact-section-head">
+                <span class="contact-eyebrow">TAVORYNQ</span>
+                <h2 id="contactBrandTitle">Contacting Tavorynq</h2>
+                <p>
+                    Tavorynq is the technology brand behind Scientific Calculator. For website-related questions,
+                    feedback, suggestions, or issue reports, you can contact us through the email address below.
+                </p>
+            </div>
+
+            <div class="contact-brand-card">
+                <div>
+                    <h3>Website-related questions and feedback</h3>
+                    <p>
+                        The website does not operate a backend contact system. The contact form prepares an email draft
+                        in your email application, and you can also email us directly. No response time is guaranteed.
+                    </p>
+                </div>
+
+                <div class="contact-brand-action">
+                    <span class="contact-brand-label">Email</span>
+                    <a class="contact-direct-email" href="mailto:tavorynq@gmail.com">tavorynq@gmail.com</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="contact-cta" aria-labelledby="contactCtaTitle">
+            <div class="contact-cta-inner">
+                <h2 id="contactCtaTitle">Ready to calculate?</h2>
+                <p>
+                    Return to the free Scientific Calculator and use trigonometry, logarithms, powers, roots, memory
+                    functions, and calculation history in your browser.
+                </p>
+                <a class="contact-btn contact-btn-primary" href="index.html">Use Scientific Calculator</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="contact-footer" role="contentinfo">
+        <div class="contact-footer-inner">
+            <div class="contact-footer-grid">
+                <div class="contact-footer-brand-col">
+                    <div class="contact-footer-brand">
+                        <span class="contact-brand-mark" aria-hidden="true">∑</span>
+                        <span>Scientific Calculator</span>
+                    </div>
+                    <p class="contact-footer-desc">
+                        A free online scientific calculator for basic arithmetic, trigonometry, logarithms, powers,
+                        roots, factorials, memory functions, and calculation history.
+                    </p>
+                </div>
+
+                <div class="contact-footer-col">
+                    <h3>Pages</h3>
+                    <nav class="contact-footer-links" aria-label="Footer navigation">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                    </nav>
+                </div>
+
+                <div class="contact-footer-col">
+                    <h3>Information</h3>
+                    <nav class="contact-footer-links" aria-label="Information links">
+                        <a href="contact.html">Contact Us</a>
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="contact-footer-bottom">
+                <span>© 2026 Scientific Calculator. All rights reserved.</span>
+                <span>
+                    <a href="index.html">Open Calculator</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Minimal JavaScript: mobile navigation and mailto contact form -->
+    <script>
+        (function () {
+            'use strict';
+
+            /* Mobile navigation */
+            var navToggle = document.getElementById('contactNavToggle');
+            var nav = document.getElementById('contactNav');
+
+            if (navToggle && nav) {
+                navToggle.addEventListener('click', function () {
+                    var isOpen = nav.classList.toggle('is-open');
+                    navToggle.setAttribute('aria-expanded', String(isOpen));
+                });
+
+                nav.querySelectorAll('a').forEach(function (link) {
+                    link.addEventListener('click', function () {
+                        nav.classList.remove('is-open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                    });
+                });
+
+                document.addEventListener('keydown', function (event) {
+                    if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+                        nav.classList.remove('is-open');
+                        navToggle.setAttribute('aria-expanded', 'false');
+                        navToggle.focus();
+                    }
+                });
+            }
+
+            /* Contact form */
+            var form = document.getElementById('contactForm');
+            if (!form) {
+                return;
+            }
+
+            var fields = {
+                name: {
+                    input: document.getElementById('contactName'),
+                    error: document.getElementById('contactNameError'),
+                    validate: function (value) {
+                        if (!value.trim()) {
+                            return 'Please enter your full name.';
+                        }
+                        if (value.trim().length < 2) {
+                            return 'Please enter at least 2 characters for your name.';
+                        }
+                        return '';
+                    }
+                },
+                email: {
+                    input: document.getElementById('contactEmail'),
+                    error: document.getElementById('contactEmailError'),
+                    validate: function (value) {
+                        var trimmed = value.trim();
+                        if (!trimmed) {
+                            return 'Please enter your email address.';
+                        }
+                        var pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!pattern.test(trimmed)) {
+                            return 'Please enter a valid email address, such as name@example.com.';
+                        }
+                        return '';
+                    }
+                },
+                subject: {
+                    input: document.getElementById('contactSubject'),
+                    error: document.getElementById('contactSubjectError'),
+                    validate: function (value) {
+                        if (!value.trim()) {
+                            return 'Please enter a subject.';
+                        }
+                        return '';
+                    }
+                },
+                message: {
+                    input: document.getElementById('contactMessage'),
+                    error: document.getElementById('contactMessageError'),
+                    validate: function (value) {
+                        var trimmed = value.trim();
+                        if (!trimmed) {
+                            return 'Please write a message.';
+                        }
+                        if (trimmed.length < 10) {
+                            return 'Please write a message of at least 10 characters.';
+                        }
+                        return '';
+                    }
+                }
+            };
+
+            function validateField(field) {
+                if (!field.input) {
+                    return true;
+                }
+
+                var message = field.validate(field.input.value);
+
+                if (field.error) {
+                    field.error.textContent = message;
+                }
+
+                if (message) {
+                    field.input.setAttribute('aria-invalid', 'true');
+                    return false;
+                }
+
+                field.input.removeAttribute('aria-invalid');
+                return true;
+            }
+
+            Object.keys(fields).forEach(function (key) {
+                var field = fields[key];
+                if (!field.input) {
+                    return;
+                }
+
+                field.input.addEventListener('input', function () {
+                    if (field.error && field.error.textContent) {
+                        validateField(field);
+                    }
+                });
+
+                field.input.addEventListener('blur', function () {
+                    validateField(field);
+                });
+            });
+
+            var status = document.getElementById('contactFormStatus');
+
+            form.addEventListener('submit', function (event) {
+                event.preventDefault();
+
+                var firstInvalid = null;
+
+                Object.keys(fields).forEach(function (key) {
+                    var field = fields[key];
+                    var isValid = validateField(field);
+                    if (!isValid && !firstInvalid) {
+                        firstInvalid = field.input;
+                    }
+                });
+
+                if (firstInvalid) {
+                    firstInvalid.focus();
+                    if (status) {
+                        status.hidden = true;
+                    }
+                    return;
+                }
+
+                var name = fields.name.input.value.trim();
+                var email = fields.email.input.value.trim();
+                var subject = fields.subject.input.value.trim();
+                var message = fields.message.input.value.trim();
+
+                var mailSubject = 'Scientific Calculator Contact: ' + subject;
+                var mailBody =
+                    'Name: ' + name + '\n' +
+                    'Email: ' + email + '\n' +
+                    'Subject: ' + subject + '\n\n' +
+                    'Message:\n' + message;
+
+                var mailtoLink =
+                    'mailto:tavorynq@gmail.com' +
+                    '?subject=' + encodeURIComponent(mailSubject) +
+                    '&body=' + encodeURIComponent(mailBody);
+
+                if (status) {
+                    status.hidden = false;
+                }
+
+                window.location.href = mailtoLink;
+            });
+        })();
+    </script>
+</body>
+</html>
